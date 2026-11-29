@@ -13,7 +13,7 @@
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/rafael.dev.br/"><img src="https://skillicons.dev/icons?i=instagram" width="44" alt="Instagram" title="Instagram" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:rafael.dev.contato@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="E-mail" title="E-mail" /></a>
+  <a href="mailto:email.rafael.dev.contato@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="E-mail" title="E-mail" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/rafaelcruzcamara"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub" title="GitHub" /></a>
 </p>
@@ -125,7 +125,7 @@
       <a href="https://www.linkedin.com/in/rafael-cruz-3305a03a3/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /><br /><b>LinkedIn</b></a>
     </td>
     <td align="center" width="180">
-      <a href="mailto:rafael.dev.contato@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="E-mail" /><br /><b>E-mail</b></a>
+      <a href="mailto:email.rafael.dev.contato@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" alt="E-mail" /><br /><b>E-mail</b></a>
     </td>
     <td align="center" width="180">
       <a href="https://www.instagram.com/rafael.dev.br/"><img src="https://skillicons.dev/icons?i=instagram" width="48" alt="Instagram" /><br /><b>Instagram</b></a>
