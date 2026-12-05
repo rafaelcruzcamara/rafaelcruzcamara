@@ -30,7 +30,7 @@
       <sub><b>QUEM SOU</b></sub>
     </td>
     <td>
-      Sou desenvolvedor em formação, dedicado ao estudo e à construção de aplicações e sistemas. Tenho interesse principalmente no <b>desenvolvimento de software</b>, <b>lógica de programação</b>, <b>arquitetura de sistemas</b> e criação de soluções que sejam úteis, eficientes e bem estruturadas.
+      Sou desenvolvedor em formação, dedicado ao estudo e à construção de aplicações e sistemas. Tenho interesse principalmente no <b>desenvolvimento de software</b>, <b>lógica de programação</b>, <b>arquitetura de sistemas</b> e criação de soluções que sejam úteis, eficientes e bem estruturadas. Tenho 17 anos e estou cursando o 3° ano do ensino médio.
     </td>
   </tr>
   <tr>
